@@ -1,0 +1,134 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* Primary Colors */
+    --color-primary: #FF6B6B; /* warm coral */
+    --color-primary-50: #FFF5F5; /* very light coral */
+    --color-primary-100: #FFE5E5; /* light coral */
+    --color-primary-200: #FFCCCC; /* lighter coral */
+    --color-primary-500: #FF6B6B; /* base coral */
+    --color-primary-600: #E55555; /* darker coral */
+    --color-primary-700: #CC4444; /* dark coral */
+    --color-primary-foreground: #FFFFFF; /* white */
+
+    /* Secondary Colors */
+    --color-secondary: #4ECDC4; /* complementary teal */
+    --color-secondary-50: #F0FDFC; /* very light teal */
+    --color-secondary-100: #CCFBF1; /* light teal */
+    --color-secondary-200: #99F6E4; /* lighter teal */
+    --color-secondary-500: #4ECDC4; /* base teal */
+    --color-secondary-600: #3BB5AD; /* darker teal */
+    --color-secondary-700: #2D9B94; /* dark teal */
+    --color-secondary-foreground: #FFFFFF; /* white */
+
+    /* Accent Colors */
+    --color-accent: #45B7D1; /* trust-building blue */
+    --color-accent-50: #F0F9FF; /* very light blue */
+    --color-accent-100: #E0F2FE; /* light blue */
+    --color-accent-200: #BAE6FD; /* lighter blue */
+    --color-accent-500: #45B7D1; /* base blue */
+    --color-accent-600: #3A9BC1; /* darker blue */
+    --color-accent-700: #2E7D9A; /* dark blue */
+    --color-accent-foreground: #FFFFFF; /* white */
+
+    /* Background Colors */
+    --color-background: #FAFAFA; /* warm off-white */
+    --color-surface: #FFFFFF; /* pure white */
+    --color-muted: #F5F5F5; /* light gray */
+    --color-muted-foreground: #7F8C8D; /* balanced gray */
+
+    /* Text Colors */
+    --color-text-primary: #2C3E50; /* rich charcoal */
+    --color-text-secondary: #7F8C8D; /* balanced gray */
+    --color-text-muted: #95A5A6; /* light gray */
+
+    /* Status Colors */
+    --color-success: #27AE60; /* natural green */
+    --color-success-50: #F0FDF4; /* very light green */
+    --color-success-100: #DCFCE7; /* light green */
+    --color-success-500: #27AE60; /* base green */
+    --color-success-foreground: #FFFFFF; /* white */
+
+    --color-warning: #F39C12; /* warm orange */
+    --color-warning-50: #FFFBEB; /* very light orange */
+    --color-warning-100: #FEF3C7; /* light orange */
+    --color-warning-500: #F39C12; /* base orange */
+    --color-warning-foreground: #FFFFFF; /* white */
+
+    --color-error: #E74C3C; /* clear red */
+    --color-error-50: #FEF2F2; /* very light red */
+    --color-error-100: #FEE2E2; /* light red */
+    --color-error-500: #E74C3C; /* base red */
+    --color-error-foreground: #FFFFFF; /* white */
+
+    /* Border Colors */
+    --color-border: #E1E8ED; /* light gray border */
+    --color-border-muted: #F1F5F9; /* very light border */
+
+    /* Shadow Colors */
+    --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+    --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+    --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+
+    /* Typography */
+    --font-heading: 'Inter', sans-serif;
+    --font-body: 'Inter', sans-serif;
+    --font-caption: 'Inter', sans-serif;
+    --font-data: 'JetBrains Mono', monospace;
+
+    /* Spacing */
+    --spacing-xs: 0.25rem; /* 4px */
+    --spacing-sm: 0.5rem; /* 8px */
+    --spacing-md: 1rem; /* 16px */
+    --spacing-lg: 1.5rem; /* 24px */
+    --spacing-xl: 2rem; /* 32px */
+
+    /* Border Radius */
+    --radius-sm: 0.5rem; /* 8px */
+    --radius-md: 1rem; /* 16px */
+
+    /* Animation */
+    --transition-fast: 200ms cubic-bezier(0.4, 0.0, 0.2, 1);
+    --transition-normal: 400ms cubic-bezier(0.4, 0.0, 0.2, 1);
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-text-primary font-body;
+    font-feature-settings: "rlig" 1, "calt" 1;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-heading;
+  }
+}
+
+@layer components {
+  .shadow-elevation-1 {
+    box-shadow: var(--shadow-sm);
+  }
+
+  .shadow-elevation-2 {
+    box-shadow: var(--shadow-md);
+  }
+
+  .shadow-elevation-3 {
+    box-shadow: var(--shadow-lg);
+  }
+
+  .transition-micro {
+    transition: var(--transition-fast);
+  }
+
+  .transition-standard {
+    transition: var(--transition-normal);
+  }
+}
